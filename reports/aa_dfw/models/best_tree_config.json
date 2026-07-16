@@ -1,0 +1,31 @@
+{
+  "model": "XGBoost",
+  "parameters": {
+    "max_depth": 11,
+    "learning_rate": 0.03,
+    "min_child_weight": 60,
+    "n_estimators": 500
+  },
+  "categorical_features": [
+    "startingAirport",
+    "destinationAirport",
+    "ROUTE",
+    "FLIGHT_MONTH",
+    "FLIGHT_DAY_OF_WEEK",
+    "SEARCH_DAY_OF_WEEK",
+    "DEPARTURE_TIME_GROUP",
+    "segmentsEquipmentDescription"
+  ],
+  "numeric_features": [
+    "DAYS_UNTIL_DEPARTURE",
+    "DEPARTURE_HOUR_LOCAL",
+    "ARRIVAL_HOUR_LOCAL",
+    "TRAVEL_DURATION_MINUTES",
+    "totalTravelDistance",
+    "isBasicEconomy",
+    "IS_WEEKEND_DEPARTURE"
+  ],
+  "target": "totalFare",
+  "scope": "AA DFW nonstop coach",
+  "holdout_used": false
+}

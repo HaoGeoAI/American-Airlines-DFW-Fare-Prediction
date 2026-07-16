@@ -1,0 +1,105 @@
+feature,importance
+num__TRAVEL_DURATION_MINUTES,18650
+num__DAYS_UNTIL_DEPARTURE,17587
+num__DEPARTURE_HOUR_LOCAL,9278
+num__ARRIVAL_HOUR_LOCAL,7072
+num__totalTravelDistance,4748
+cat__FLIGHT_MONTH_8,4302
+cat__FLIGHT_MONTH_9,3029
+cat__FLIGHT_DAY_OF_WEEK_Monday,2781
+cat__FLIGHT_DAY_OF_WEEK_Tuesday,2678
+cat__FLIGHT_DAY_OF_WEEK_Thursday,2638
+cat__FLIGHT_MONTH_6,2493
+cat__FLIGHT_DAY_OF_WEEK_Friday,2473
+cat__FLIGHT_DAY_OF_WEEK_Sunday,2449
+cat__FLIGHT_DAY_OF_WEEK_Wednesday,2382
+cat__FLIGHT_DAY_OF_WEEK_Saturday,2333
+cat__FLIGHT_MONTH_7,2280
+num__IS_WEEKEND_DEPARTURE,2205
+cat__startingAirport_DFW,1659
+cat__FLIGHT_MONTH_5,1620
+cat__DEPARTURE_TIME_GROUP_Afternoon,1522
+cat__segmentsEquipmentDescription_Airbus A321,1480
+num__isBasicEconomy,1381
+cat__DEPARTURE_TIME_GROUP_Morning,1054
+cat__segmentsEquipmentDescription_Boeing 737-800,965
+cat__FLIGHT_MONTH_10,949
+cat__DEPARTURE_TIME_GROUP_Evening,810
+cat__destinationAirport_MIA,782
+cat__destinationAirport_LAX,743
+cat__startingAirport_LGA,686
+cat__destinationAirport_LGA,645
+cat__startingAirport_LAX,641
+cat__startingAirport_PHL,617
+cat__startingAirport_CLT,601
+cat__startingAirport_MIA,591
+cat__startingAirport_EWR,545
+cat__startingAirport_DEN,540
+cat__destinationAirport_ORD,535
+cat__startingAirport_ORD,518
+cat__destinationAirport_PHL,502
+cat__destinationAirport_SFO,490
+cat__destinationAirport_CLT,486
+cat__startingAirport_DTW,483
+cat__startingAirport_SFO,457
+cat__startingAirport_ATL,455
+cat__destinationAirport_ATL,449
+cat__destinationAirport_DTW,448
+cat__FLIGHT_MONTH_4,447
+cat__destinationAirport_EWR,442
+cat__startingAirport_JFK,424
+cat__destinationAirport_BOS,400
+cat__DEPARTURE_TIME_GROUP_Overnight,400
+cat__segmentsEquipmentDescription_UNKNOWN,378
+cat__destinationAirport_IAD,329
+cat__destinationAirport_DEN,328
+cat__destinationAirport_JFK,321
+cat__SEARCH_DAY_OF_WEEK_Tuesday,297
+cat__segmentsEquipmentDescription_Airbus A320,277
+cat__SEARCH_DAY_OF_WEEK_Monday,265
+cat__SEARCH_DAY_OF_WEEK_Friday,235
+cat__SEARCH_DAY_OF_WEEK_Saturday,233
+cat__SEARCH_DAY_OF_WEEK_Wednesday,224
+cat__destinationAirport_DFW,192
+cat__SEARCH_DAY_OF_WEEK_Thursday,192
+cat__startingAirport_IAD,174
+cat__SEARCH_DAY_OF_WEEK_Sunday,153
+cat__startingAirport_BOS,144
+cat__ROUTE_LAX_DFW,110
+cat__ROUTE_DFW_LGA,109
+cat__ROUTE_DFW_LAX,104
+cat__ROUTE_DFW_ORD,100
+cat__ROUTE_DFW_MIA,93
+cat__ROUTE_DFW_PHL,90
+cat__ROUTE_ORD_DFW,89
+cat__ROUTE_DFW_SFO,86
+cat__ROUTE_DFW_CLT,85
+cat__ROUTE_LGA_DFW,84
+cat__ROUTE_PHL_DFW,79
+cat__ROUTE_MIA_DFW,78
+cat__segmentsEquipmentDescription_Embraer 175,76
+cat__segmentsEquipmentDescription_Airbus A319,76
+cat__ROUTE_DFW_DTW,73
+cat__ROUTE_DFW_JFK,71
+cat__ROUTE_ATL_DFW,71
+cat__ROUTE_DFW_BOS,71
+cat__ROUTE_EWR_DFW,68
+cat__segmentsEquipmentDescription_Boeing 737 MAX 8,64
+cat__ROUTE_CLT_DFW,63
+cat__ROUTE_DFW_EWR,62
+cat__ROUTE_DFW_ATL,56
+cat__segmentsEquipmentDescription_Boeing 777-200,55
+cat__ROUTE_SFO_DFW,54
+cat__ROUTE_DEN_DFW,54
+cat__ROUTE_DFW_DEN,53
+cat__ROUTE_JFK_DFW,48
+cat__segmentsEquipmentDescription_Boeing 787-8,47
+cat__ROUTE_DTW_DFW,41
+cat__ROUTE_DFW_IAD,40
+cat__segmentsEquipmentDescription_BOEING 787-9,32
+cat__ROUTE_IAD_DFW,24
+cat__ROUTE_BOS_DFW,11
+cat__startingAirport_OAK,0
+cat__ROUTE_OTHER_ROUTE,0
+cat__segmentsEquipmentDescription_Embraer 190,0
+cat__segmentsEquipmentDescription_BOEING 777-300ER,0

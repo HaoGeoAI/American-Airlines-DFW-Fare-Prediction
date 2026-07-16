@@ -1,0 +1,24 @@
+# Python environments and caches
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated and large local data
+data/raw/
+data/interim/
+data/processed/
+
+# Local runtime state
+/models/
+mlruns/
+mlartifacts/
+mlflow.db
+logs/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/

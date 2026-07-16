@@ -1,0 +1,105 @@
+feature,importance
+num__isBasicEconomy,0.098165534
+cat__ROUTE_DFW_LGA,0.062023904
+cat__destinationAirport_PHL,0.05114682
+cat__ROUTE_DFW_PHL,0.04995888
+cat__ROUTE_PHL_DFW,0.041450273
+cat__startingAirport_PHL,0.040419932
+num__totalTravelDistance,0.038305495
+cat__ROUTE_LGA_DFW,0.038200352
+cat__destinationAirport_LGA,0.02625364
+cat__startingAirport_LGA,0.02471722
+cat__ROUTE_DFW_CLT,0.021188948
+cat__destinationAirport_CLT,0.018636648
+cat__ROUTE_CLT_DFW,0.015858503
+cat__segmentsEquipmentDescription_Embraer 175,0.014855276
+cat__destinationAirport_MIA,0.014346991
+cat__ROUTE_MIA_DFW,0.012527394
+cat__destinationAirport_DFW,0.012387563
+cat__ROUTE_DFW_JFK,0.012350885
+cat__startingAirport_CLT,0.010625533
+cat__ROUTE_DFW_MIA,0.010338165
+cat__ROUTE_DTW_DFW,0.009685844
+cat__startingAirport_MIA,0.009630891
+cat__destinationAirport_JFK,0.009436441
+cat__segmentsEquipmentDescription_Airbus A320,0.009413232
+cat__segmentsEquipmentDescription_Airbus A321,0.009340532
+cat__ROUTE_DFW_DTW,0.009182191
+cat__segmentsEquipmentDescription_Boeing 737-800,0.008956781
+cat__ROUTE_SFO_DFW,0.00835092
+cat__FLIGHT_MONTH_7,0.007994992
+cat__destinationAirport_BOS,0.007807495
+cat__FLIGHT_MONTH_6,0.0077586393
+cat__startingAirport_SFO,0.0076597575
+cat__destinationAirport_SFO,0.0075825495
+cat__ROUTE_DFW_BOS,0.007326073
+cat__destinationAirport_DTW,0.0073220152
+cat__FLIGHT_MONTH_8,0.0072651943
+cat__startingAirport_DFW,0.0071834903
+cat__ROUTE_IAD_DFW,0.0069947857
+cat__ROUTE_DFW_IAD,0.0069506443
+cat__startingAirport_LAX,0.0068646045
+cat__startingAirport_DTW,0.0067259083
+cat__startingAirport_JFK,0.0064729643
+cat__destinationAirport_IAD,0.0064458814
+cat__startingAirport_DEN,0.0064235437
+cat__ROUTE_DEN_DFW,0.0064128987
+cat__ROUTE_ORD_DFW,0.006323803
+cat__destinationAirport_EWR,0.0062880707
+cat__FLIGHT_MONTH_9,0.006110945
+cat__FLIGHT_MONTH_5,0.006044312
+cat__FLIGHT_DAY_OF_WEEK_Sunday,0.0059394683
+cat__destinationAirport_ORD,0.005812454
+cat__ROUTE_BOS_DFW,0.0058044316
+num__ARRIVAL_HOUR_LOCAL,0.005572313
+cat__startingAirport_ORD,0.0053015635
+cat__ROUTE_EWR_DFW,0.0050648074
+cat__ROUTE_DFW_ORD,0.004902657
+cat__ROUTE_LAX_DFW,0.0047938325
+cat__FLIGHT_DAY_OF_WEEK_Tuesday,0.0045844065
+cat__ROUTE_DFW_EWR,0.0045587556
+cat__FLIGHT_DAY_OF_WEEK_Saturday,0.0045357617
+cat__destinationAirport_LAX,0.004379354
+cat__ROUTE_DFW_SFO,0.004377078
+cat__startingAirport_EWR,0.004329827
+cat__ROUTE_DFW_ATL,0.0043104272
+cat__DEPARTURE_TIME_GROUP_Overnight,0.004238488
+num__TRAVEL_DURATION_MINUTES,0.004204867
+cat__ROUTE_DFW_LAX,0.0041088946
+cat__FLIGHT_DAY_OF_WEEK_Wednesday,0.0041026827
+cat__startingAirport_IAD,0.004073364
+num__DEPARTURE_HOUR_LOCAL,0.0039124256
+cat__FLIGHT_DAY_OF_WEEK_Monday,0.0038666374
+cat__startingAirport_ATL,0.0036505717
+cat__ROUTE_JFK_DFW,0.0036081579
+num__DAYS_UNTIL_DEPARTURE,0.0035727937
+cat__startingAirport_BOS,0.0035013529
+cat__destinationAirport_ATL,0.003401946
+cat__destinationAirport_DEN,0.003373366
+cat__segmentsEquipmentDescription_Boeing 737 MAX 8,0.0032463602
+cat__FLIGHT_MONTH_10,0.003240473
+cat__ROUTE_ATL_DFW,0.0030598796
+cat__FLIGHT_MONTH_4,0.0029808201
+cat__FLIGHT_DAY_OF_WEEK_Thursday,0.0028580392
+num__IS_WEEKEND_DEPARTURE,0.0027375687
+cat__ROUTE_DFW_DEN,0.0026585264
+cat__segmentsEquipmentDescription_UNKNOWN,0.0026318629
+cat__FLIGHT_DAY_OF_WEEK_Friday,0.0024617363
+cat__segmentsEquipmentDescription_Boeing 777-200,0.0023847555
+cat__segmentsEquipmentDescription_Airbus A319,0.0019448343
+cat__DEPARTURE_TIME_GROUP_Morning,0.0019202316
+cat__DEPARTURE_TIME_GROUP_Afternoon,0.0018746787
+cat__DEPARTURE_TIME_GROUP_Evening,0.0017766877
+cat__segmentsEquipmentDescription_Boeing 787-8,0.00093284243
+cat__SEARCH_DAY_OF_WEEK_Tuesday,0.0009045127
+cat__SEARCH_DAY_OF_WEEK_Monday,0.0008409722
+cat__SEARCH_DAY_OF_WEEK_Sunday,0.00069410546
+cat__SEARCH_DAY_OF_WEEK_Saturday,0.0006287268
+cat__SEARCH_DAY_OF_WEEK_Friday,0.0005929313
+cat__segmentsEquipmentDescription_BOEING 787-9,0.00055102544
+cat__SEARCH_DAY_OF_WEEK_Wednesday,0.00054862536
+cat__SEARCH_DAY_OF_WEEK_Thursday,0.00048264588
+cat__segmentsEquipmentDescription_BOEING 777-300ER,0.00045109674
+cat__startingAirport_OAK,0.0
+cat__ROUTE_OTHER_ROUTE,0.0
+cat__segmentsEquipmentDescription_Embraer 190,0.0

@@ -1,0 +1,17 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "jupyter.notebookFileRoot": "${workspaceFolder}",
+  "jupyter.askForKernelRestart": false,
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true,
+    ".uv-cache": true
+  },
+  "files.watcherExclude": {
+    "**/data/raw/**": true,
+    "**/data/interim/**": true,
+    "**/data/processed/**": true,
+    "**/.uv-cache/**": true
+  }
+}

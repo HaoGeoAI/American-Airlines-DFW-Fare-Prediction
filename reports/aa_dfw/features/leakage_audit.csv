@@ -1,0 +1,7 @@
+column,classification,action
+totalFare,target,never include in X
+baseFare,direct component of totalFare,exclude
+legId,identifier repeated across searches,exclude
+fareBasisCode,offer detail unavailable to ordinary user,optional enriched model only
+seatsRemaining,"displayed availability, often capped",optional enriched model only
+isNonStop/isRefundable/airline/cabin,constant after scope,exclude

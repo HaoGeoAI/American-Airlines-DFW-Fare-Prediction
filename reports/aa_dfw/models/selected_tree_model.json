@@ -1,0 +1,24 @@
+{
+  "selected_model": "XGBoost",
+  "metric": "validation MAE",
+  "mae": 29.860289626901594,
+  "best_iteration": 687,
+  "features": [
+    "startingAirport",
+    "destinationAirport",
+    "ROUTE",
+    "FLIGHT_MONTH",
+    "FLIGHT_DAY_OF_WEEK",
+    "SEARCH_DAY_OF_WEEK",
+    "DEPARTURE_TIME_GROUP",
+    "segmentsEquipmentDescription",
+    "DAYS_UNTIL_DEPARTURE",
+    "DEPARTURE_HOUR_LOCAL",
+    "ARRIVAL_HOUR_LOCAL",
+    "TRAVEL_DURATION_MINUTES",
+    "totalTravelDistance",
+    "isBasicEconomy",
+    "IS_WEEKEND_DEPARTURE"
+  ],
+  "holdout_used": false
+}

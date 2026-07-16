@@ -1,0 +1,4 @@
+split,rows,min_search,max_search
+train,1518847,2022-04-16,2022-08-31
+validation,193016,2022-09-01,2022-09-20
+holdout,150382,2022-09-21,2022-10-05

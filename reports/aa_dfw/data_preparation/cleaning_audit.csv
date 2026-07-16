@@ -1,0 +1,4 @@
+split,input_rows,invalid_rows,duplicate_rows,output_rows
+train,1518847,0,0,1518847
+validation,193016,0,0,193016
+holdout,150382,0,0,150382
